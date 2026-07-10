@@ -1,123 +1,139 @@
 # 🏥 Hospital Readmission Dashboard
 
-An interactive **Power BI Dashboard** developed to analyze hospital readmission data, monitor patient risk levels, and provide actionable insights for healthcare decision-making.
+An interactive Power BI dashboard designed to analyze hospital readmissions, identify high-risk patients, and provide healthcare insights through dynamic visualizations and KPI tracking.
 
 ---
 
-## 📌 Project Overview
+## 📌 Overview
 
-The Hospital Readmission Dashboard enables healthcare professionals to monitor patient admissions, identify high-risk patients, analyze demographic trends, and evaluate treatment and diagnosis patterns through interactive visualizations.
+This project presents an interactive healthcare dashboard built in **Power BI** to help hospitals monitor patient readmissions and support data-driven decision-making.
 
-The dashboard supports both **Monthly Analysis** and **Custom Date Range Analysis**, allowing users to explore healthcare data dynamically.
+The dashboard includes two interactive pages:
+
+- 📅 Monthly View
+- 📊 Custom Date Range View
+
+Users can explore patient trends, risk levels, demographics, diagnoses, and treatment information using dynamic filters and slicers.
 
 ---
 
 ## 🎯 Objectives
 
 - Monitor hospital readmission trends.
-- Identify patients with a high risk of readmission.
+- Identify high-risk patients.
 - Analyze patient demographics.
-- Evaluate diagnosis and treatment distribution.
-- Track average patient age and hospital stay duration.
-- Support data-driven healthcare decisions.
+- Track average patient age and length of stay.
+- Explore diagnosis and treatment distributions.
+- Support healthcare decision-making with interactive dashboards.
 
 ---
 
 ## 📊 Dashboard Features
 
 ### 📅 Monthly View
+
 - Total Patients
-- Average Patient Age
-- Average Stay Duration
-- High-Risk Patients Count
-- Daily Patient Trend
+- High-Risk Patients
+- Average Age
+- Average Length of Stay
+- Average Previous Readmissions
 - Risk Distribution
-- Diagnosis Analysis
-- Treatment Analysis
+- Age Group Distribution
 - Patient Distribution by Region
 - Gender Distribution
-- Age Group Distribution
-
-### 📈 Custom View
-- Dynamic Date Range Selection
-- Monthly Patient Trend
-- Interactive Filtering
-- KPI Cards
-- Comparative Healthcare Insights
+- Treatment Distribution
+- Top Diagnoses
+- Daily Admissions Trend
 
 ---
 
-## 📌 Key Performance Indicators (KPIs)
+### 📈 Custom View
+
+- Dynamic Date Range Filter
+- Total Patients
+- High-Risk Patients
+- Average Age
+- Average Length of Stay
+- Average Previous Readmissions
+- Age Group Analysis
+- Regional Analysis
+- Treatment Analysis
+- Diagnosis Analysis
+- Monthly Admissions Trend
+
+---
+
+## 📌 KPIs
 
 - 👥 Total Patients
 - ⚠️ High-Risk Patients
 - 🎂 Average Age
-- 🏥 Average Stay Duration
+- 🏥 Average Length of Stay
 - 🔄 Average Previous Readmissions
 
 ---
 
 ## 🛠️ Tools & Technologies
 
-- Microsoft Power BI
+- Power BI
 - Power Query
 - DAX
-- Data Modeling
-- Microsoft Excel
 - SQL
-- Data Visualization
-
----
-
-## 📚 Skills Demonstrated
-
-- Data Cleaning
-- Data Transformation
+- Microsoft Excel
 - Data Modeling
-- DAX Measures
-- KPI Development
-- Dashboard Design
-- Interactive Reporting
-- Healthcare Analytics
-- Business Intelligence
+- Data Visualization
+- Figma 
 
 ---
 
-## 📈 Dashboard Insights
+## 📈 Insights
 
-The dashboard provides insights into:
+This dashboard helps healthcare professionals:
 
-- Readmission risk levels.
-- Patient demographic distribution.
-- Diagnosis frequency.
-- Treatment type analysis.
-- Regional patient distribution.
-- Daily and monthly admission trends.
-- Hospital stay duration.
-- Healthcare performance indicators.
+- Identify patients at high risk of readmission.
+- Monitor patient admission trends.
+- Analyze demographic distributions.
+- Evaluate treatment and diagnosis patterns.
+- Compare monthly healthcare performance.
+- Track hospital KPIs interactively.
 
 ---
 
-## 📌 DAX Measures Used
+## 📂 Dataset
 
-Examples include:
+The dataset contains healthcare information including:
 
-- Total Patients
-- High Risk Patients
-- Average Age
-- Average Stay Duration
-- Previous Readmission Average
-- Risk Percentage
-- Dynamic Date Measures
+- Patient ID
+- Admission Date
+- Age
+- Gender
+- Region
+- Diagnosis
+- Treatment Type
+- Previous Readmissions
+- Length of Stay
+- Readmission Risk Label
+
+---
+
+## 📷 Dashboard Preview
+
+### Monthly View
+
+<img src="Screenshots/Monthly View.png" width="100%">
+
+### Custom View
+
+<img src="Screenshots/Custom View.png" width="100%">
 
 ---
 
 ## 🚀 Future Improvements
 
-- Predictive Analytics using Machine Learning
-- AI-powered Patient Risk Prediction
-- Real-time Data Integration
-- Drill-through Reports
+- Machine Learning Readmission Prediction
+- AI-powered Healthcare Insights
+- Real-Time Data Integration
+- Advanced KPI Analysis
 - Department Performance Dashboard
 
 ---
@@ -126,20 +142,21 @@ Examples include:
 
 **Mahmoud Ali**
 
-Data Analyst | Power BI Developer
+**Data Analyst | Power BI Developer**
 
 ### Skills
 
 - Power BI
-- Python
-- SQL
-- Excel
-- Tableau
 - DAX
 - Power Query
+- SQL
+- Python
+- Pandas
+- NumPy
+- Excel
+- Tableau
 - Data Visualization
-- Business Intelligence
 
 ---
 
-⭐ If you found this project useful, don't forget to give it a star.
+## ⭐ If you like this project, don't forget to star the repository.
