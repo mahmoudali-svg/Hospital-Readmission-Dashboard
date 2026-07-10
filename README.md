@@ -116,18 +116,6 @@ The dataset contains healthcare information including:
 
 ---
 
-## 📷 Dashboard Preview
-
-### Monthly View
-
-<img src="Screenshots/Monthly View.png" width="100%">
-
-### Custom View
-
-<img src="Screenshots/Custom View.png" width="100%">
-
----
-
 ## 🚀 Future Improvements
 
 - Machine Learning Readmission Prediction
